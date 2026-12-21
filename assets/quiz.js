@@ -14,7 +14,12 @@ function yearOpts(y){
   while(s.size<4){const o=y+(Math.floor(Math.random()*8)+1)*(Math.random()<.5?-1:1);if(o>=MIN&&o<=MAX)s.add(o)}
   return [...s].sort((a,b)=>a-b);
 }
-window.__quiz={POOL,yearOpts,pick3,shuffle};
+function recYearOpts(y){
+  const ys=[...new Set(R.map(r=>r[YK]))].filter(x=>x!==y).sort((m,n)=>Math.abs(m-y)-Math.abs(n-y)).slice(0,6);
+  return [y,...shuffle(ys).slice(0,3)].sort((m,n)=>m-n);
+}
+const yOpts=y=>Q.yearsFromRecords?recYearOpts(y):yearOpts(y);
+window.__quiz={POOL,yearOpts:yOpts,pick3,shuffle};
 let S={mode:'mix',len:10},G;
 
 function home(){
@@ -49,7 +54,7 @@ function start(){
 function ask(){
   const {r,k}=G.qs[G.i];
   const ans=r[k];
-  const opts=k===YK?yearOpts(r[YK]):shuffle([ans,...pick3(POOL[k],ans)]);
+  const opts=k===YK?yOpts(r[YK]):shuffle([ans,...pick3(POOL[k],ans)]);
   G.cur={ans,opts,k};G.done=false;
   const rows=F.map(f=>f.k===k
     ?`<div class="row hid" id="hid"><span class="rl">${f.icon} ${esc(f.label)}</span><span class="rv" id="hv">❓</span></div>`

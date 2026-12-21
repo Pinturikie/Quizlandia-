@@ -50,3 +50,14 @@ h1{font-size:1.7rem;margin:.2em 0 .1em;line-height:1.2}
 .miss li{padding:8px 0;border-bottom:1px solid var(--line);line-height:1.4}
 .miss small{color:var(--mute);display:block}
 .note{font-size:.8rem;color:var(--mute);text-align:center;margin-top:16px;line-height:1.5}
+a{color:inherit}
+.back{display:inline-block;color:var(--mute);text-decoration:none;font-size:.9rem;margin-bottom:10px}
+.back:hover{color:var(--gold2)}
+.grid{display:grid;gap:12px}
+.qcard{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.qcard:hover,.qcard:focus-visible{border-color:var(--gold);outline:none}
+.qcard .qi{font-size:1.8rem}
+.qcard h2{margin:.2em 0 .15em;font-size:1.2rem}
+.qcard p{margin:0;color:var(--mute);line-height:1.45;font-size:.92rem}
+.qcard small{display:block;margin-top:8px;color:var(--gold2);font-size:.8rem}
+

@@ -3,20 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ოსკარის ვიქტორინა — გამოიცანი ფილმი, რეჟისორი, მსახიობი და წელი</title>
-<meta name="description" content="ოსკარის საუკეთესო ფილმების ვიქტორინა 1980–2025: ერთ ბარათზე ფილმი, რეჟისორი, საუკეთესო მსახიობი და წელი. ერთი ველი დამალულია და უნდა გამოიცნო.">
+<title>Quizlandia — ვიქტორინები</title>
+<meta name="description" content="Quizlandia: ქართულენოვანი ვიქტორინები კინოზე, ლიტერატურაზე და სხვა თემებზე. აირჩიე ვიქტორინა და გამოიცანი.">
 <meta name="theme-color" content="#14110d">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ka_GE">
-<meta property="og:title" content="ოსკარის ვიქტორინა">
-<meta property="og:description" content="გამოიცანი ოსკარის გამარჯვებული ფილმი, რეჟისორი, მსახიობი ან წელი (1980–2025).">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Quizlandia — ვიქტორინები">
+<meta property="og:description" content="ქართულენოვანი ვიქტორინები კინოზე, ლიტერატურაზე და სხვა თემებზე.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<main id="app" style="width:100%;max-width:520px"></main>
-<noscript>ვიქტორინის გასაშვებად ჩართე JavaScript.</noscript>
-<script src="data.js"></script>
-<script src="app.js"></script>
+<main id="app" style="width:100%;max-width:520px">
+  <span class="star">★</span>
+  <h1 style="text-align:center">Quizlandia</h1>
+  <p class="sub" style="text-align:center">აირჩიე ვიქტორინა და გამოიცანი.</p>
+  <div class="grid" id="list"></div>
+  <noscript>ვიქტორინების სანახავად ჩართე JavaScript.</noscript>
+</main>
+<script src="assets/quizzes.js"></script>
+<script>
+document.getElementById('list').innerHTML=window.QUIZZES.map(q=>`<a class="qcard" href="${q.path}"><span class="qi">${q.icon}</span><h2>${q.title}</h2><p>${q.desc}</p><small>${q.count} ჩანაწერი</small></a>`).join('');
+</script>
 </body>
 </html>

@@ -9,6 +9,7 @@
 - `assets/quizzes.js` — ვიქტორინების სია მთავარი გვერდისთვის
 - `oscar/` — ოსკარის ვიქტორინა (`index.html` + `data.js`)
 - `nobel/` — ნობელის პრემია ლიტერატურაში (`index.html` + `data.js`)
+- `nobel-1950/` — ნობელის პრემია ლიტერატურაში, 1950–1979 (`index.html` + `data.js`)
 - `worldcup/` — მსოფლიო ჩემპიონატი ფეხბურთში (`index.html` + `data.js`)
 - `paintings-1/` — მსოფლიოს 50 ცნობილი ნახატი, ნაწილი 1 (`index.html` + `data.js`)
 - `paintings-2/` — მსოფლიოს 50 ცნობილი ნახატი, ნაწილი 2 (`index.html` + `data.js`)

@@ -15,12 +15,13 @@
 - `paintings-2/` — მსოფლიოს 50 ცნობილი ნახატი, ნაწილი 2 (`index.html` + `data.js`)
 - `music/` — მსოფლიოს 50 ცნობილი სიმღერა, ყველა ჟანრი (`index.html` + `data.js`)
 - `classical/` — კლასიკური მუსიკის 50 შედევრი (`index.html` + `data.js`)
+- `architecture/` — მსოფლიოს 40 გამორჩეული ნაგებობა (`index.html` + `data.js`)
 
 ## ახალი ვიქტორინის დამატება
 1. დააკოპირე `nobel/` საქაღალდე ახალი სახელით, მაგ. `sports/`.
 2. `data.js`-ში შეცვალე სათაური, აღწერა, ველები (`fields`) და ჩანაწერები (`records`). ქართული/ინგლისური წყვილებისთვის გამოიყენე `geo`.
 3. `index.html`-ში შეცვალე `<title>` და აღწერა.
-4. `assets/quizzes.js`-ში დაამატე ერთი ხაზი ახალი ვიქტორინისთვის და `cat`-ში მიუთითე კატეგორია (`literature`, `music`, `art`, `cinema`, `sport`). ახალი კატეგორია `CATEGORIES` სიაში ემატება.
+4. `assets/quizzes.js`-ში დაამატე ერთი ხაზი ახალი ვიქტორინისთვის და `cat`-ში მიუთითე კატეგორია (`literature`, `music`, `art`, `architecture`, `cinema`, `sport`). ახალი კატეგორია `CATEGORIES` სიაში ემატება.
 
 ## გამოქვეყნება
 GitHub Pages: Settings → Pages → Branch `main` / `/ (root)`.

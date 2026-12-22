@@ -11,19 +11,28 @@
 <meta property="og:title" content="Quizlandia — ვიქტორინები">
 <meta property="og:description" content="ქართულენოვანი ვიქტორინები კინოზე, ლიტერატურაზე და სხვა თემებზე.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
 <main id="app" style="width:100%;max-width:520px">
   <span class="star">★</span>
   <h1 style="text-align:center">Quizlandia</h1>
   <p class="sub" style="text-align:center">აირჩიე ვიქტორინა და გამოიცანი.</p>
-  <div class="grid" id="list"></div>
+  <div id="list"></div>
   <noscript>ვიქტორინების სანახავად ჩართე JavaScript.</noscript>
 </main>
-<script src="assets/quizzes.js"></script>
 <script>
-document.getElementById('list').innerHTML=window.QUIZZES.map(q=>`<a class="qcard" href="${q.path}"><span class="qi">${q.icon}</span><h2>${q.title}</h2><p>${q.desc}</p><small>${q.count} ჩანაწერი</small></a>`).join('');
+// სია ყოველ ჯერზე ახლიდან იტვირთება, რომ ახალი ვიქტორინა ბრაუზერის ქეშის გამო არ დაიგვიანოს.
+const sc=document.createElement('script');
+sc.src='assets/quizzes.js?t='+Date.now();
+sc.onload=()=>{
+  const card=q=>`<a class="qcard" href="${q.path}"><span class="qi">${q.icon}</span><h3>${q.title}</h3><p>${q.desc}</p><small>${q.count} ჩანაწერი</small></a>`;
+  const known=new Set(CATEGORIES.map(c=>c.id));
+  const groups=[...CATEGORIES.map(c=>({...c,items:QUIZZES.filter(q=>q.cat===c.id)})),{id:'other',icon:'⭐',title:'სხვა',items:QUIZZES.filter(q=>!known.has(q.cat))}].filter(c=>c.items.length);
+  document.getElementById('list').innerHTML=groups.map(c=>`<section class="cat" aria-labelledby="cat-${c.id}"><h2 id="cat-${c.id}">${c.icon} ${c.title}</h2><div class="grid">${c.items.map(card).join('')}</div></section>`).join('');
+};
+sc.onerror=()=>{document.getElementById('list').textContent='სია ვერ ჩაიტვირთა. განაახლე გვერდი.'};
+document.body.append(sc);
 </script>
 </body>
 </html>

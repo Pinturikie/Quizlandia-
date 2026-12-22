@@ -4,6 +4,7 @@ window.CATEGORIES=[
   {id:'music',icon:'🎶',title:'მუსიკა'},
   {id:'art',icon:'🎨',title:'მხატვრობა'},
   {id:'architecture',icon:'🏛️',title:'არქიტექტურა'},
+  {id:'mythology',icon:'🏺',title:'მითოლოგია'},
   {id:'cinema',icon:'🎬',title:'კინო'},
   {id:'sport',icon:'🏆',title:'სპორტი'}
 ];
@@ -16,6 +17,8 @@ window.QUIZZES=[
   {cat:'art',path:'paintings-1/',icon:'🖼️',title:'მსოფლიოს 50 ცნობილი ნახატი (ნაწილი 1)',desc:'ნახატი, შემქმნელი, წელი და მხატვრის ქვეყანა.',count:50},
   {cat:'art',path:'paintings-2/',icon:'🖼️',title:'მსოფლიოს 50 ცნობილი ნახატი (ნაწილი 2)',desc:'კიდევ 50 ნახატი: შემქმნელი, წელი და მხატვრის ქვეყანა.',count:50},
   {cat:'architecture',path:'architecture/',icon:'🏛️',title:'მსოფლიოს 40 გამორჩეული ნაგებობა',desc:'ნაგებობა, არქიტექტორი, აშენების წელი და ქვეყანა (537–2012).',count:40},
+  {cat:'mythology',path:'myth-greek/',icon:'⚡',title:'ბერძნული მითოლოგიის 50 ღმერთი',desc:'გამოიცანი, რისი ღმერთი იყო ზევსი, ათენა, ჰერმესი და სხვები.',count:50},
+  {cat:'mythology',path:'myth-roman/',icon:'🦅',title:'რომაული მითოლოგიის 50 ღმერთი',desc:'გამოიცანი, რისი ღმერთი იყო მარსი, ვენერა, იანუსი და სხვები.',count:50},
   {cat:'cinema',path:'oscar/',icon:'🎬',title:'ოსკარის ვიქტორინა',desc:'საუკეთესო ფილმი, რეჟისორი, მსახიობი და წელი (1980–2025).',count:46},
   {cat:'sport',path:'worldcup/',icon:'⚽',title:'მსოფლიო ჩემპიონატი ფეხბურთში',desc:'ჩემპიონი, მასპინძელი ქვეყანა, ფინალის სტადიონი და წელი (1930–2026).',count:23}
 ];

@@ -19,8 +19,19 @@ function recYearOpts(y){
   return [y,...shuffle(ys).slice(0,3)].sort((m,n)=>m-n);
 }
 const yOpts=y=>Q.yearsFromRecords?recYearOpts(y):yearOpts(y);
-window.__quiz={POOL,yearOpts:yOpts,pick3,shuffle};
-let S={mode:'mix',len:10},G;
+// არასწორი პასუხები. tagKey-ის შემთხვევაში გამოირიცხება ჩანაწერები, რომლებსაც სწორ პასუხთან საერთო თემა აქვთ (ისინიც სწორი იქნებოდა).
+function wrong3(r,k){
+  const T=Q.tagKey;if(!T)return pick3(POOL[k],r[k]);
+  const near=new Set(R.filter(x=>x[T].some(t=>r[T].includes(t))).map(x=>x[k]));
+  return pick3(POOL[k].filter(v=>!near.has(v)),r[k]);
+}
+// რეჟიმები: თუ ვიქტორინას საკუთარი modes არ აქვს, გამოიყენება „აურიე“ და „მხოლოდ წელი“.
+const MODES=Q.modes||[
+  {id:'mix',label:'🎲 აურიე ('+F.map(f=>f.label).join(', ')+')',keys:F.map(f=>f.k)},
+  {id:'year',label:'📅 მხოლოდ წელი',keys:[YK]}
+];
+window.__quiz={wrong3,POOL,yearOpts:yOpts,pick3,shuffle};
+let S={mode:MODES[0].id,len:10},G;
 
 function home(){
   const tb=(v,l)=>`<button data-v="${v}" aria-pressed="${S.mode===v}">${l}</button>`;
@@ -31,7 +42,7 @@ function home(){
   <p class="sub" style="text-align:center">${esc(Q.subtitle)}</p>
   <div class="card">
     <p class="lbl">რეჟიმი</p>
-    <div class="seg" id="t">${tb('mix','🎲 აურიე ('+F.map(f=>f.label).join(', ')+')')}${tb('year','📅 მხოლოდ წელი')}</div>
+    <div class="seg" id="t">${MODES.map(m=>tb(m.id,esc(m.label))).join('')}</div>
     <p class="lbl">კითხვების რაოდენობა</p>
     <div class="seg" id="l">
       <button data-v="10" aria-pressed="${S.len===10}">10</button>
@@ -47,7 +58,8 @@ function home(){
 }
 
 function start(){
-  G={qs:shuffle(R).slice(0,S.len).map(r=>({r,k:S.mode==='year'?YK:F[Math.floor(Math.random()*F.length)].k})),i:0,score:0,streak:0,best:0,ok:0,miss:[],done:false};
+  const ks=MODES.find(m=>m.id===S.mode).keys;
+  G={qs:shuffle(R).slice(0,S.len).map(r=>({r,k:ks[Math.floor(Math.random()*ks.length)]})),i:0,score:0,streak:0,best:0,ok:0,miss:[],done:false};
   ask();
 }
 
@@ -56,7 +68,7 @@ const imgTag=r=>r.img?`<img class="pic" src="${esc(r.img)}" alt="" onerror="this
 function ask(){
   const {r,k}=G.qs[G.i];
   const ans=r[k];
-  const opts=k===YK?yOpts(r[YK]):shuffle([ans,...pick3(POOL[k],ans)]);
+  const opts=k===YK?yOpts(r[YK]):shuffle([ans,...wrong3(r,k)]);
   G.cur={ans,opts,k};G.done=false;
   const rows=F.map(f=>f.k===k
     ?`<div class="row hid" id="hid"><span class="rl">${f.icon} ${esc(f.label)}</span><span class="rv" id="hv">❓</span></div>`
@@ -108,7 +120,7 @@ function finish(){
     <div class="score">${G.score}<span style="font-size:1.2rem;color:var(--mute)"> / ${n*10}</span></div>
     <p class="sub" style="text-align:center;margin-bottom:0">${verdict}<br>სწორია ${G.ok} / ${n} (${pct}%) · საუკეთესო სერია: ${G.best}</p>
   </div>
-  ${G.miss.length?`<div class="card"><p class="lbl">შეცდომები</p><ul class="miss">${G.miss.map(m=>`<li>${fs(m.r[Q.primary])} (${esc(m.r[YK])})<small>${esc(lab(m.k))}: სწორია „${fs(m.ans)}“ · შენი პასუხი: „${fs(m.chosen)}“</small></li>`).join('')}</ul></div>`:''}
+  ${G.miss.length?`<div class="card"><p class="lbl">შეცდომები</p><ul class="miss">${G.miss.map(m=>`<li>${fs(m.r[Q.primary])}${m.r[YK]===undefined?'':` (${esc(m.r[YK])})`}<small>${esc(lab(m.k))}: სწორია „${fs(m.ans)}“ · შენი პასუხი: „${fs(m.chosen)}“</small></li>`).join('')}</ul></div>`:''}
   <button class="btn" id="again">თავიდან</button>
   <button class="btn ghost" id="menu">მენიუ</button>
   <p style="text-align:center;margin-top:14px"><a class="back" href="../">← ყველა ვიქტორინა</a></p>`;

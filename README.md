@@ -16,12 +16,16 @@
 - `music/` — მსოფლიოს 50 ცნობილი სიმღერა, ყველა ჟანრი (`index.html` + `data.js`)
 - `classical/` — კლასიკური მუსიკის 50 შედევრი (`index.html` + `data.js`)
 - `architecture/` — მსოფლიოს 40 გამორჩეული ნაგებობა (`index.html` + `data.js`)
+- `myth-greek/` — ბერძნული მითოლოგიის 50 ღმერთი (`index.html` + `data.js`)
+- `myth-roman/` — რომაული მითოლოგიის 50 ღმერთი (`index.html` + `data.js`)
 
 ## ახალი ვიქტორინის დამატება
 1. დააკოპირე `nobel/` საქაღალდე ახალი სახელით, მაგ. `sports/`.
 2. `data.js`-ში შეცვალე სათაური, აღწერა, ველები (`fields`) და ჩანაწერები (`records`). ქართული/ინგლისური წყვილებისთვის გამოიყენე `geo`.
 3. `index.html`-ში შეცვალე `<title>` და აღწერა.
-4. `assets/quizzes.js`-ში დაამატე ერთი ხაზი ახალი ვიქტორინისთვის და `cat`-ში მიუთითე კატეგორია (`literature`, `music`, `art`, `architecture`, `cinema`, `sport`). ახალი კატეგორია `CATEGORIES` სიაში ემატება.
+4. `assets/quizzes.js`-ში დაამატე ერთი ხაზი ახალი ვიქტორინისთვის და `cat`-ში მიუთითე კატეგორია (`literature`, `music`, `art`, `architecture`, `mythology`, `cinema`, `sport`). ახალი კატეგორია `CATEGORIES` სიაში ემატება.
+
+თუ ვიქტორინაში წელი არ არის, `data.js`-ში მიუთითე `modes` (რეჟიმები და დასამალი ველები). `tagKey` გამორიცხავს არასწორ პასუხებს, რომლებსაც სწორ პასუხთან საერთო თემა აქვთ. მაგალითი: `myth-greek/`.
 
 ## გამოქვეყნება
 GitHub Pages: Settings → Pages → Branch `main` / `/ (root)`.

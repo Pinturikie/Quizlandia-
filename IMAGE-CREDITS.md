@@ -1,0 +1,86 @@
+# სურათების წყაროები
+
+სურათები Wikimedia Commons-იდანაა (საზოგადოებრივ საკუთრებაში მყოფი ნახატების რეპროდუქციები).
+
+- Mona Lisa — Leonardo da Vinci: https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
+- The Last Supper — Leonardo da Vinci: https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg
+- The Birth of Venus — Sandro Botticelli: https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg
+- The Creation of Adam — Michelangelo: https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg
+- The School of Athens — Raphael: https://commons.wikimedia.org/wiki/File:"The_School_of_Athens"_by_Raffaello_Sanzio_da_Urbino.jpg
+- Venus of Urbino — Titian: https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+- The Calling of Saint Matthew — Caravaggio: https://commons.wikimedia.org/wiki/File:Caravaggio_—_The_Calling_of_Saint_Matthew.jpg
+- Judith Slaying Holofernes — Artemisia Gentileschi: https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg
+- The Arnolfini Portrait — Jan van Eyck: https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg
+- The Garden of Earthly Delights — Hieronymus Bosch: https://commons.wikimedia.org/wiki/File:The_Garden_of_earthly_delights.jpg
+- The Ambassadors — Hans Holbein the Younger: https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+- Las Meninas — Diego Velázquez: https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg
+- The Night Watch — Rembrandt: https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg
+- The Anatomy Lesson of Dr. Nicolaes Tulp — Rembrandt: https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg
+- Girl with a Pearl Earring — Johannes Vermeer: https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg
+- The Swing — Jean-Honoré Fragonard: https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg
+- The Oath of the Horatii — Jacques-Louis David: https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Musée_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg
+- The Death of Marat — Jacques-Louis David: https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg
+- The Third of May 1808 — Francisco Goya: https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg
+- La Grande Odalisque — Jean-Auguste-Dominique Ingres: https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_RF_1158.jpg
+- Wanderer above the Sea of Fog — Caspar David Friedrich: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+- The Raft of the Medusa — Théodore Géricault: https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg
+- The Hay Wain — John Constable: https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg
+- Liberty Leading the People — Eugène Delacroix: https://commons.wikimedia.org/wiki/File:La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg
+- The Great Wave off Kanagawa — Hokusai: https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg
+- The Fighting Temeraire — J. M. W. Turner: https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg
+- Ophelia — John Everett Millais: https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg
+- The Gleaners — Jean-François Millet: https://commons.wikimedia.org/wiki/File:Jean-François_Millet_-_Gleaners_-_Google_Art_Project_2.jpg
+- Luncheon on the Grass — Édouard Manet: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg
+- Whistler's Mother — James McNeill Whistler: https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg
+- Impression, Sunrise — Claude Monet: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+- Bal du moulin de la Galette — Pierre-Auguste Renoir: https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg
+- A Bar at the Folies-Bergère — Édouard Manet: https://commons.wikimedia.org/wiki/File:"Un_Bar_aux_Folies-Bergère"_by_Édouard_Manet_(1882).jpg
+- A Sunday Afternoon on the Island of La Grande Jatte — Georges Seurat: https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg
+- Sunflowers — Vincent van Gogh: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg
+- The Starry Night — Vincent van Gogh: https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg
+- The Scream — Edvard Munch: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+- The Kiss — Gustav Klimt: https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
+- The Dance — Henri Matisse: https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg
+- Composition VII — Wassily Kandinsky: https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg
+- Black Square — Kazimir Malevich: https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg
+- American Gothic — Grant Wood: https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg
+- Composition with Red, Blue and Yellow — Piet Mondrian: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg
+- Primavera — Sandro Botticelli: https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg
+- Lady with an Ermine — Leonardo da Vinci: https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg
+- Self-Portrait at Twenty-Eight — Albrecht Dürer: https://commons.wikimedia.org/wiki/File:Dürer_Alte_Pinakothek.jpg
+- The Tempest — Giorgione: https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg
+- The Sistine Madonna — Raphael: https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_(Gemäldegalerie_Alter_Meister,_Dresden,_1513-14._Óleo_sobre_lienzo,_265_x_196_cm).jpg
+- The Last Judgment — Michelangelo: https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg
+- The Wedding Feast at Cana — Paolo Veronese: https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008.jpg
+- The Burial of the Count of Orgaz — El Greco: https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG
+- The Surrender of Breda — Diego Velázquez: https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg
+- The Milkmaid — Johannes Vermeer: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png
+- View of Delft — Johannes Vermeer: https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg
+- The Return of the Prodigal Son — Rembrandt: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg
+- The Blue Boy — Thomas Gainsborough: https://commons.wikimedia.org/wiki/File:The_Blue_Boy.jpg
+- The Nightmare — Henry Fuseli: https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Füssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg
+- The Family of Charles IV — Francisco Goya: https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV.jpg
+- Rain, Steam and Speed — J. M. W. Turner: https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg
+- A Burial at Ornans — Gustave Courbet: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg
+- The Kiss — Francesco Hayez: https://commons.wikimedia.org/wiki/File:El_Beso_(Pinacoteca_de_Brera,_Milán,_1859).jpg
+- Olympia — Édouard Manet: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
+- Barge Haulers on the Volga — Ilya Repin: https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg
+- The Dance Class — Edgar Degas: https://commons.wikimedia.org/wiki/File:Edgar_Degas_The_Dance_Class.jpg
+- Woman with a Parasol — Claude Monet: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg
+- Paris Street; Rainy Day — Gustave Caillebotte: https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg
+- The Battle of Grunwald — Jan Matejko: https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg
+- Luncheon of the Boating Party — Pierre-Auguste Renoir: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg
+- Bathers at Asnières — Georges Seurat: https://commons.wikimedia.org/wiki/File:Baigneurs_a_Asnieres.jpg
+- Ivan the Terrible and His Son Ivan — Ilya Repin: https://commons.wikimedia.org/wiki/File:Iván_el_Terrible_y_su_hijo,_por_Iliá_Repin.jpg
+- Café Terrace at Night — Vincent van Gogh: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Café_at_Night_(Place_du_Forum)_1888.jpg
+- Christ's Entry into Brussels in 1889 — James Ensor: https://commons.wikimedia.org/wiki/File:Christ's_Entry_into_Brussels_in_1889.jpg
+- Demon Seated — Mikhail Vrubel: https://commons.wikimedia.org/wiki/File:Vrubel_Demon.jpg
+- The Card Players — Paul Cézanne: https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_Cézanne.jpg
+- The Sleeping Gypsy — Henri Rousseau: https://commons.wikimedia.org/wiki/File:La_Bohémienne_endormie.jpg
+- Where Do We Come From? What Are We? Where Are We Going? — Paul Gauguin: https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From?_What_Are_We?_Where_Are_We_Going?_(1897-98).jpg
+- Bogatyrs — Viktor Vasnetsov: https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_Богатыри_-_Google_Art_Project.jpg
+- Portrait of Adele Bloch-Bauer I — Gustav Klimt: https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg
+- The Tower of Blue Horses — Franz Marc: https://commons.wikimedia.org/wiki/File:Franz_Marc_029a.jpg
+- Death and the Maiden — Egon Schiele: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Der_Tod_und_das_Mädchen.jpg
+- The Jack Pine — Tom Thomson: https://commons.wikimedia.org/wiki/File:The_Jack_Pine,_by_Tom_Thomson.jpg
+- Broadway Boogie Woogie — Piet Mondrian: https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg

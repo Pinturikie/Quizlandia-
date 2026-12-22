@@ -61,3 +61,5 @@ a{color:inherit}
 .qcard p{margin:0;color:var(--mute);line-height:1.45;font-size:.92rem}
 .qcard small{display:block;margin-top:8px;color:var(--gold2);font-size:.8rem}
 
+
+.pic{display:block;max-width:100%;max-height:300px;width:auto;height:auto;margin:0 auto 12px;border-radius:8px}

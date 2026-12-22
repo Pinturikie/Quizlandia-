@@ -51,6 +51,8 @@ function start(){
   ask();
 }
 
+const imgTag=r=>r.img?`<img class="pic" src="${esc(r.img)}" alt="" onerror="this.remove()">`:'';
+
 function ask(){
   const {r,k}=G.qs[G.i];
   const ans=r[k];
@@ -63,7 +65,7 @@ function ask(){
   app.innerHTML=`
   <div class="top"><span>კითხვა <b>${G.i+1}</b> / ${G.qs.length}</span><span>ქულა <b>${G.score}</b> · სერია <b>${G.streak}</b></span></div>
   <div class="bar"><i style="width:${G.i/G.qs.length*100}%"></i></div>
-  <div class="ticket" style="--h:${hue(r[Q.hueKey])}">${rows}</div>
+  <div class="ticket" style="--h:${hue(r[Q.hueKey])}"><div id="pic">${k===Q.primary?'':imgTag(r)}</div>${rows}</div>
   <div class="card">
     <p class="q" style="margin-top:0">${esc(field.ask)}</p>
     <div class="opts ${k===YK?'two':''}" id="o">${opts.map((o,i)=>`<button data-i="${i}">${fh(o)}</button>`).join('')}</div>
@@ -79,6 +81,7 @@ function answer(btn){
   document.querySelectorAll('#o button').forEach(b=>{b.disabled=true;if(String(q.opts[+b.dataset.i])===String(q.ans))b.classList.add('ok');else if(b===btn)b.classList.add('bad')});
   document.getElementById('hid').classList.add(right?'ok':'bad');
   document.getElementById('hv').innerHTML=fh(q.ans);
+  if(k===Q.primary)document.getElementById('pic').innerHTML=imgTag(r);
   if(right){G.score+=10;G.ok++;G.streak++;G.best=Math.max(G.best,G.streak)}else{G.streak=0;G.miss.push({r,k,chosen,ans:q.ans})}
   const last=G.i===G.qs.length-1;
   document.getElementById('out').innerHTML=`

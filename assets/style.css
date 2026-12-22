@@ -57,7 +57,9 @@ a{color:inherit}
 .qcard{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .qcard:hover,.qcard:focus-visible{border-color:var(--gold);outline:none}
 .qcard .qi{font-size:1.8rem}
-.qcard h2{margin:.2em 0 .15em;font-size:1.2rem}
+.cat{margin-top:28px}
+.cat>h2{margin:0 0 12px;font-size:1.35rem;color:var(--gold2)}
+.qcard h3{margin:.2em 0 .15em;font-size:1.2rem}
 .qcard p{margin:0;color:var(--mute);line-height:1.45;font-size:.92rem}
 .qcard small{display:block;margin-top:8px;color:var(--gold2);font-size:.8rem}
 
